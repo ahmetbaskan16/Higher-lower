@@ -1,0 +1,6 @@
+{
+  "name": "Football Higher or Lower",
+  "description": "Guess which football player has a higher or lower market value, EA FC rating, or career goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
